@@ -1717,19 +1717,30 @@
       -webkit-appearance: none;
       height: 44px;
       border: 1px solid var(--line);
-      background: var(--surface);
-      color: var(--ink);
+      background: #F4EBDD;
+      color: #5A3828;
       font-family: inherit;
       font-weight: 700;
       font-size: 13.5px;
       border-radius: 999px;
       padding: 0 32px 0 14px;
       cursor: pointer;
-      max-width: 132px
+      max-width: 132px;
+      color-scheme: light
     }
 
     .lang-select:hover {
-      background: var(--chip)
+      background: #F4EBDD
+    }
+
+    .lang-select option {
+      background: #F4EBDD;
+      color: #5A3828;
+    }
+
+    .lang-select option:checked {
+      background: #6B472F;
+      color: #FFF8ED;
     }
 
     .lang-wrap::after {
